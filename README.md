@@ -4,12 +4,12 @@ A lightweight, self-hosted logging platform built with Go, PostgreSQL, and Docke
 
 ## Features
 
-- 🚀 **Fast Full-Text Search** - PostgreSQL GIN indexes provide sub-100ms search across millions of logs
-- 🔒 **Multi-Tenant** - Isolated projects with API key authentication
-- 📊 **Advanced Filtering** - Filter by level, source, timestamp, and search queries
-- 🐳 **Docker-First** - Production-ready containerized deployment
-- 📈 **Performant** - Batch log ingestion handles 1000+ logs/second
-- 🧪 **Well-Tested** - 86%+ code coverage with comprehensive test suite
+- **Fast Full-Text Search** - PostgreSQL GIN indexes provide sub-100ms search across millions of logs
+- **Multi-Tenant** - Isolated projects with API key authentication
+- **Advanced Filtering** - Filter by level, source, timestamp, and search queries
+- **Docker-First** - Production-ready containerized deployment
+- **Performant** - Batch log ingestion handles 1000+ logs/second
+- **Well-Tested** - 86%+ code coverage with comprehensive test suite
 
 ## Quick Start
 
